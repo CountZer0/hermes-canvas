@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Runtime state & logs
+canvas-state.json
+dev-server.log
+jobs/
+
+# macOS / Windows metadata
+.DS_Store
+Thumbs.db
+*.Identifier
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if someone runs npm inside the plugin dir by mistake)
+node_modules/
